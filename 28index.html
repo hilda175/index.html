@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BrightPrint — Print & Graphic Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="BrightPrint — professional print and graphic design services: branding, flyers, posters, packaging, large format printing." />
+  <style>
+    :root{
+      --accent:#ff6b35; /* orange */
+      --dark:#0f1724; /* near black */
+      --muted:#6b7280;
+      --card:#ffffff;
+      --glass: rgba(255,255,255,0.06);
+      --maxw:1100px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#f7fbff 0%, #ffffff 100%);color:var(--dark);-webkit-font-smoothing:antialiased}
+    .container{max-width:var(--maxw);margin:0 auto;padding:36px 20px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#ff9b6b);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:48px 0}
+    .eyebrow{color:var(--accent);font-weight:700}
+    h1{font-size:clamp(28px,6vw,44px);margin:8px 0 12px;line-height:1.05}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .cta{display:inline-block;background:var(--accent);color:white;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+    .secondary{margin-left:12px;padding:10px 16px;border-radius:10px;border:1px solid #e6e9ee;text-decoration:none;color:var(--dark);background:transparent}
+    .card{background:var(--card);border-radius:14px;padding:18px;box-shadow:0 6px 24px rgba(16,24,40,0.06)}
+    .hero-visual{height:320px;border-radius:12px;overflow:hidden;border:4px solid #fff;box-shadow:0 12px 40px rgba(16,24,40,0.08);display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#fff,#f7f9fc)}
+    /* Services */
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:42px 0}
+    .service{padding:18px;border-radius:12px;background:var(--glass);backdrop-filter: blur(6px);border:1px solid rgba(15,23,36,0.04)}
+    .service h3{margin:10px 0 6px}
+    .portfolio{margin:28px 0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .thumb{height:160px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid #eef2f6}
+    .thumb img{width:100%;height:100%;object-fit:cover}
+    .pricing{display:flex;gap:18px;margin:28px 0}
+    .price-card{flex:1;padding:18px;border-radius:12px;background:linear-gradient(180deg,#fff,#fbfbfd);border:1px solid #eef2f6}
+    footer{padding:32px 0;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+    .contact-form{display:grid;gap:12px}
+    input,textarea{padding:12px;border-radius:8px;border:1px solid #e5e7eb;font-size:14px}
+    button[type=submit]{background:var(--accent);color:white;padding:12px;border-radius:8px;border:0;font-weight:700}
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .pricing{flex-direction:column}
+    }
+    @media (max-width:520px){
+      .services{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">BP</div>
+        <div>
+          <div style="font-weight:800">BrightPrint</div>
+          <div style="font-size:12px;color:var(--muted)">Print & Graphic Studio</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Commercial Printing • Branding • Design</div>
+        <h1>High-quality prints and memorable designs that make your brand pop</h1>
+        <p class="lead">We design and print marketing materials, packaging, signage, and branded merchandise with fast turnaround and unbeatable color accuracy. Proudly serving businesses across Kenya and East Africa.</p>
+        <a class="cta" href="#contact">Get a free quote</a>
+        <a class="secondary" href="#portfolio">See portfolio</a>
+
+        <div style="margin-top:26px" class="card" id="services">
+          <strong style="display:block;margin-bottom:8px">Why choose BrightPrint</strong>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <div style="font-size:13px;color:var(--muted)">Quick turnarounds</div>
+            <div style="font-size:13px;color:var(--muted)">Premium materials</div>
+            <div style="font-size:13px;color:var(--muted)">Color-managed printing</div>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="card hero-visual" aria-hidden="true">
+          <!-- Replace these placeholder images with your work -->
+          <img src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Print samples" style="width:100%;height:100%;object-fit:cover">
+        </div>
+      </aside>
+    </section>
+
+    <section>
+      <h2 style="margin:6px 0 12px">Services</h2>
+      <div class="services">
+        <div class="service card">
+          <strong>Graphic Design</strong>
+          <h3>Branding & Identity</h3>
+          <p style="color:var(--muted);font-size:14px;margin:6px 0">Logo design, brand guidelines, business stationery, and visual identity systems.</p>
+        </div>
+        <div class="service card">
+          <strong>Print Production</strong>
+          <h3>Flyers, Posters, Packaging</h3>
+          <p style="color:var(--muted);font-size:14px;margin:6px 0">Offset & digital printing, finishing, lamination, die-cutting, and custom packaging.</p>
+        </div>
+        <div class="service card">
+          <strong>Large Format</strong>
+          <h3>Billboards & Signage</h3>
+          <p style="color:var(--muted);font-size:14px;margin:6px 0">Banners, vehicle wraps, shopfront signage and trade show displays.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+      <h2 style="margin:6px 0 12px">Selected Work</h2>
+      <div class="grid">
+        <div class="thumb card"><img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project 1"></div>
+        <div class="thumb card"><img src="https://images.unsplash.com/photo-1503602642458-232111445657?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project 2"></div>
+        <div class="thumb card"><img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project 3"></div>
+        <div class="thumb card"><img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project 4"></div>
+        <div class="thumb card"><img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project 5"></div>
+        <div class="thumb card"><img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project 6"></div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 style="margin:6px 0 12px">Quick Pricing</h2>
+      <div class="pricing">
+        <div class="price-card card">
+          <strong>Business Cards</strong>
+          <p style="color:var(--muted);margin:8px 0">Standard 350gsm, double-sided — from KES 1,200 / 250 pcs</p>
+          <a class="cta" href="#contact">Order</a>
+        </div>
+        <div class="price-card card">
+          <strong>Flyers</strong>
+          <p style="color:var(--muted);margin:8px 0">A5 full color, matte lamination — from KES 3,500 / 1000 pcs</p>
+          <a class="cta" href="#contact">Order</a>
+        </div>
+        <div class="price-card card">
+          <strong>Banners</strong>
+          <p style="color:var(--muted);margin:8px 0">PVC outdoor banners — from KES 1,800 / m²</p>
+          <a class="cta" href="#contact">Order</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h2>Contact</h2>
+      <div style="display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:12px">
+        <div>
+          <p style="color:var(--muted)">Send us a message with your brief and files. We'll reply with a costed quote and turnaround time.</p>
+          <form class="contact-form card" onsubmit="event.preventDefault();alert('Thanks — we\'ll reach out soon!')">
+            <input type="text" name="name" placeholder="Full name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="text" name="company" placeholder="Company (optional)">
+            <textarea name="message" rows="4" placeholder="Brief / requirements" required></textarea>
+            <button type="submit">Send message</button>
+          </form>
+        </div>
+        <aside class="card">
+          <strong>Studio</strong>
+          <p style="margin:6px 0;color:var(--muted);font-size:14px">Nairobi, Kenya • Mon–Fri 8:30–17:00</p>
+          <p style="margin:6px 0;font-weight:700">hello@brightprint.co</p>
+          <p style="margin-top:10px;color:var(--muted);font-size:13px">Phone: +254 712 345678</p>
+        </aside>
+      </div>
+    </section>
+
+    <footer>
+      <div style="font-size:13px">© <span id="year"></span> BrightPrint — All rights reserved</div>
+      <div style="font-size:13px;color:var(--muted)">Made with ♥ — <a href="#contact" style="color:var(--muted);text-decoration:none">Get a quote</a></div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
